@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 import numpy as np
 
 st.set_page_config(layout="wide", page_title="Advanced Multi-Chart Dashboard")
-st.title("🚀 Advanced 7-Chart Data Analytics Dashboard")
+st.title("Interactive Data Visualization Dashboard")
 
 # Data loading (same as before)
 data_source = st.sidebar.radio("Data source", ["Upload File", "Use Backend API"])
